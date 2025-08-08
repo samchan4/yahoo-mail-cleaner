@@ -1,0 +1,6 @@
+click==8.1.7
+imaplib-ssl==1.0.0
+email-validator==2.1.0
+python-dotenv==1.0.0
+colorama==0.4.6
+tqdm==4.66.1
